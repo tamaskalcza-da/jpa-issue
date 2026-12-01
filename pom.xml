@@ -9,18 +9,18 @@
   <version>0.0.1</version>
 
   <properties>
-    <java.version>17</java.version>
+    <java.version>21</java.version>
     <maven.compiler.source>${java.version}</maven.compiler.source>
     <maven.compiler.target>${java.version}</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
     <jakarta.persistence.api.version>3.1.0</jakarta.persistence.api.version>
-    <postgresql.version>42.5.4</postgresql.version>
+    <postgresql.version>42.7.15</postgresql.version>
     <hibernate.version>6.3.2.Final</hibernate.version>
     <hypersistence.utils.version>3.7.0</hypersistence.utils.version>
-    <jackson.databind.version>2.16.1</jackson.databind.version>
+    <jackson.databind.version>2.23.0</jackson.databind.version>
     <junit.version>5.10.1</junit.version>
-    <assertj.core.version>3.25.1</assertj.core.version>
+    <assertj.core.version>3.27.7</assertj.core.version>
   </properties>
 
   <dependencies>
